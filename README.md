@@ -19,6 +19,7 @@ Please help contribute this list by contacting [me](https://zsdonghao.github.io/
 
 - [Tutorial for Academic (Examples in the Book)](https://github.com/tensorlayer/tensorlayer/tree/master/examples/reinforcement_learning)
 - [RLzoo for Industry](https://github.com/tensorlayer/RLzoo)
+- [BotsTest AI Lab](https://ai.botstest.com/) - Free in-browser 3D robotics and embodied-AI simulation environment with 74 MuJoCo Menagerie robots, 41 Easy/Medium/Hard RL and control tasks, and 18 VLA policy benchmarks
 
 
 ## 2. Get Start
